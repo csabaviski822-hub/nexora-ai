@@ -1,7 +1,34 @@
 {
-  "updated": "2026-11-30T08:10:55.819661+00:00",
+  "updated": "2026-12-01T01:56:09.306678+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "c342853d324ffd16",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "ed36a6f663ddfbb0",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "id": "a435f3dde9cf1dba",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+    },
     {
       "id": "ac2f786b30f6d457",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -30,19 +57,19 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "a3c9028eefd69cfd",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "a3c9028eefd69cfd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -120,15 +147,6 @@
       "published": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "17b7a2b39f098895",
-      "title": "See PR scans in action",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-    },
-    {
       "id": "a890a236270cc5e3",
       "title": "Deploying Daybreak Red",
       "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
@@ -138,10 +156,10 @@
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "82fe289fe466dcc1",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "id": "17b7a2b39f098895",
+      "title": "See PR scans in action",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
@@ -151,6 +169,15 @@
       "title": "Get started with Daybreak Blue",
       "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Thu, 19 Nov 2026 00:00:00 GMT"
+    },
+    {
+      "id": "82fe289fe466dcc1",
+      "title": "Explore the Codex Security Plugin",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
@@ -201,31 +228,22 @@
       "published": "Wed, 18 Nov 2026 06:00:00 GMT"
     },
     {
-      "id": "a1de396d3910fa2e",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "source": "OpenAI",
+      "id": "4fa80021a48c6614",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Wed, 18 Nov 2026 00:00:00 GMT"
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
     },
     {
-      "id": "68ddb817fe4001c0",
-      "title": "Advancing chip design with OpenAI models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source": "OpenAI",
+      "id": "a5b261eb143af56b",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Wed, 18 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "8f6af8c44a4a1bfb",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Tue, 17 Nov 2026 17:45:00 GMT"
+      "published": "Mon, 30 Nov 2026 15:00:00 +0000"
     },
     {
       "id": "0d108e7b71c40649",
@@ -390,22 +408,40 @@
       "published": "Wed, 21 Oct 2026 04:00:00 +0000"
     },
     {
-      "id": "74c9e10c02543c49",
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "summary": "TBD",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 13 Oct 2026 16:00:00 +0000"
+      "id": "4d5cfeddeebeeb6b",
+      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "summary": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits. The post MassRobotics, AWS, NVIDIA seeking physical AI startups appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 30 Nov 2026 21:27:48 +0000"
     },
     {
-      "id": "b6aec8c05cfc3e2f",
-      "title": "Introducing Playground: Create and play custom games",
-      "summary": "Overview of Playground",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Wed, 07 Oct 2026 12:00:00 +0000"
+      "id": "65b15cfcfef6a6ea",
+      "title": "China imposes export controls on robotics",
+      "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations. The post China imposes export controls on robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 30 Nov 2026 21:04:29 +0000"
+    },
+    {
+      "id": "bc684698ad228de0",
+      "title": "Why humanoids need more than position feedback",
+      "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control. The post Why humanoids need more than position feedback appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 30 Nov 2026 18:22:07 +0000"
+    },
+    {
+      "id": "5a49afcb0911e4fc",
+      "title": "Can robots help America build nuclear reactors faster?",
+      "summary": "The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap. The post Can robots help America build nuclear reactors faster? appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 30 Nov 2026 17:35:20 +0000"
     },
     {
       "id": "fcdd3f112f74f9c6",
@@ -505,42 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Fri, 20 Nov 2026 17:04:28 +0000"
-    },
-    {
-      "id": "6a9fca9de7cfbb1c",
-      "title": "Robotics enters its post-Jensen Huang era",
-      "summary": "One of robotics' most influential advocates is gone. Can the industry sustain its momentum without him? The post Robotics enters its post-Jensen Huang era appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/robotics-enters-its-post-jensen-huang-era/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 20 Nov 2026 03:06:28 +0000"
-    },
-    {
-      "id": "adf4fa130bdea968",
-      "title": "What industrial drone deployments reveal about real-world autonomy challenges",
-      "summary": "The engineering challenges of industrial drone autonomy include GNSS reliability, SLAM, sensor fusion, obstacle avoidance, and UAV validation. The post What industrial drone deployments reveal about real-world autonomy challenges appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/what-industrial-drone-deployments-reveal-about-real-world-autonomy-challenges/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 19 Nov 2026 17:01:55 +0000"
-    },
-    {
-      "id": "c258415fbe7ccc7c",
-      "title": "Humyn Labs raises $47M to collect real-world data for robotics",
-      "summary": "Humyn Labs provides data collected from real-world operations for frontier AI labs, robotics companies, and world-model developers. The post Humyn Labs raises $47M to collect real-world data for robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 18 Nov 2026 22:43:06 +0000"
-    },
-    {
-      "id": "9920caf4892cf407",
-      "title": "From Commercial Scale to Embodied Intelligence: The Next Challenge for Robotics",
-      "summary": "Robotics is advancing rapidly. New AI models and increasingly capable hardware are expanding what machines can perceive, understand and do. The post From Commercial Scale to Embodied Intelligence: The Next Challenge for Robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/from-commercial-scale-to-embodied-intelligence-the-next-challenge-for-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 18 Nov 2026 18:00:09 +0000"
     },
     {
       "id": "54f2316ecc01fa7a",

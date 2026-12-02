@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-01T01:56:09.306678+00:00",
+  "updated": "2026-12-02T02:15:24.592818+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "0578a492dd719d53",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 01 Dec 2026 16:30:00 GMT"
+    },
     {
       "id": "c342853d324ffd16",
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -165,19 +174,19 @@
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "da30645137037f00",
-      "title": "Get started with Daybreak Blue",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "id": "82fe289fe466dcc1",
+      "title": "Explore the Codex Security Plugin",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "82fe289fe466dcc1",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "id": "da30645137037f00",
+      "title": "Get started with Daybreak Blue",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
@@ -192,19 +201,19 @@
       "published": "Wed, 18 Nov 2026 10:00:00 GMT"
     },
     {
-      "id": "53d809d7420a3923",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "id": "58da586369f33999",
+      "title": "Research acceleration: The jagged frontier",
+      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
       "source": "OpenAI",
       "category": "AI",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "58da586369f33999",
-      "title": "Research acceleration: The jagged frontier",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+      "id": "53d809d7420a3923",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
       "source": "OpenAI",
       "category": "AI",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT"
@@ -217,15 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "99be0c0a7e074380",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 06:00:00 GMT"
     },
     {
       "id": "4fa80021a48c6614",
@@ -408,6 +408,33 @@
       "published": "Wed, 21 Oct 2026 04:00:00 +0000"
     },
     {
+      "id": "659784b9c77a7a8b",
+      "title": "Top 10 robotics stories of November 2026",
+      "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 01 Dec 2026 19:59:21 +0000"
+    },
+    {
+      "id": "bd0820ec5974ea27",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 01 Dec 2026 17:08:29 +0000"
+    },
+    {
+      "id": "9a5e0cb4fec59a2e",
+      "title": "How Generative Bionics built a humanoid robot in six months",
+      "summary": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed. The post How Generative Bionics built a humanoid robot in six months appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 01 Dec 2026 05:34:29 +0000"
+    },
+    {
       "id": "4d5cfeddeebeeb6b",
       "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
       "summary": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits. The post MassRobotics, AWS, NVIDIA seeking physical AI startups appeared first on The Robot Report .",
@@ -516,31 +543,31 @@
       "published": "Mon, 23 Nov 2026 14:20:46 +0000"
     },
     {
-      "id": "cbd74efb6599cef5",
-      "title": "The manufacturing data gap holding back physical AI",
-      "summary": "Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable decision-making and improve production efficiency. The post The manufacturing data gap holding back physical AI appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Sat, 21 Nov 2026 22:25:35 +0000"
+      "id": "38c35aacca94d0ae",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA Robotics",
+      "category": "HUMANOIDS",
+      "published": "Tue, 01 Dec 2026 18:00:22 +0000"
     },
     {
-      "id": "45d2025b060b6784",
-      "title": "Medtronic’s Hugo surgical robot ready for bigger operation",
-      "summary": "Globally, the Hugo surgical system is on track to surpass 50,000 cumulative procedures by the end of Medtronic's fiscal year. The post Medtronic&#8217;s Hugo surgical robot ready for bigger operation appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/medtronics-hugo-surgical-robot-ready-for-bigger-operation/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Sat, 21 Nov 2026 00:55:45 +0000"
+      "id": "a8722a209a0e9f01",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone [&#8230;]",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source": "NVIDIA Robotics",
+      "category": "HUMANOIDS",
+      "published": "Tue, 01 Dec 2026 10:00:26 +0000"
     },
     {
-      "id": "1fa0b5f80f54a1e2",
-      "title": "MassRobotics launching marine robotics facility on Boston Harbor",
-      "summary": "MassRobotics plans to open the marine-focused facility in early 2028, with programming starting throughout 2027. The post MassRobotics launching marine robotics facility on Boston Harbor appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/massrobotics-launching-marine-robotics-facility-on-boston-harbor/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 20 Nov 2026 17:04:28 +0000"
+      "id": "d180b694f5a096dd",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor [&#8230;]",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "source": "NVIDIA Robotics",
+      "category": "HUMANOIDS",
+      "published": "Tue, 01 Dec 2026 10:00:08 +0000"
     },
     {
       "id": "54f2316ecc01fa7a",
@@ -676,33 +703,6 @@
       "source": "NVIDIA Robotics",
       "category": "HUMANOIDS",
       "published": "Tue, 30 Jun 2026 15:00:49 +0000"
-    },
-    {
-      "id": "a5ac4346ca76b814",
-      "title": "Into the Omniverse: Three Workflows for Improving Vision AI Agent Accuracy With Synthetic Data and Fine-Tuning",
-      "summary": "Editor’s note: This post is part of Into the Omniverse, a series focused on how developers, 3D practitioners, and enterprises can transform their workflows using the latest advances in OpenUSD and NVIDIA Omniverse. Vision AI agents are becoming a practical way to automatically turn video data from the physical world into operational intelligence in factories, [&#8230;]",
-      "url": "https://blogs.nvidia.com/blog/vision-ai-agent-skills-omniverse-metropolis/",
-      "source": "NVIDIA Robotics",
-      "category": "HUMANOIDS",
-      "published": "Tue, 30 Jun 2026 13:00:27 +0000"
-    },
-    {
-      "id": "1d5abdcff129f3dc",
-      "title": "Firefly Aerospace Operates NVIDIA Jetson in Lunar Orbit for the First Time",
-      "summary": "",
-      "url": "https://blogs.nvidia.com/blog/firefly-aerospace-nvidia-jetson-lunar-orbit/",
-      "source": "NVIDIA Robotics",
-      "category": "HUMANOIDS",
-      "published": "Mon, 29 Jun 2026 15:00:04 +0000"
-    },
-    {
-      "id": "576ce7f3fab4afcd",
-      "title": "For Robotaxis, Safety Must Be Built In, Not Bolted On",
-      "summary": "Editor’s note: The name of NVIDIA DRIVE Hyperion was changed to NVIDIA Hyperion in September 2026. All references to the name have been updated in this blog. A car pulls up to the curb. The app says, “Your ride is here.” No one’s in the driver’s seat. For people who live in one of the [&#8230;]",
-      "url": "https://blogs.nvidia.com/blog/halos-os-robotaxi-safety/",
-      "source": "NVIDIA Robotics",
-      "category": "HUMANOIDS",
-      "published": "Wed, 10 Jun 2026 19:00:12 +0000"
     }
   ]
 }

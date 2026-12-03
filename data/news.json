@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-02T02:15:24.592818+00:00",
+  "updated": "2026-12-03T07:08:18.506073+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "id": "cb268dfcb2ffdabc",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "id": "1e64b36b869d8d72",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
+    },
+    {
+      "id": "5bd1befd09e03063",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "29451cfad35c65c6",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "b0b0d8a03e09294c",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "02aec8b53abe4b23",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+    },
     {
       "id": "0578a492dd719d53",
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -57,10 +120,10 @@
       "published": "Tue, 24 Nov 2026 11:00:00 GMT"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -75,10 +138,10 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be6744308",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -163,69 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "17b7a2b39f098895",
-      "title": "See PR scans in action",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "82fe289fe466dcc1",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "da30645137037f00",
-      "title": "Get started with Daybreak Blue",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "184d931227f2504d",
-      "title": "The Silent Consensus",
-      "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 10:00:00 GMT"
-    },
-    {
-      "id": "58da586369f33999",
-      "title": "Research acceleration: The jagged frontier",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "53d809d7420a3923",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "67952d9a918d2536",
-      "title": "Inside the Codex sandbox",
-      "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "id": "4fa80021a48c6614",
@@ -408,6 +408,33 @@
       "published": "Wed, 21 Oct 2026 04:00:00 +0000"
     },
     {
+      "id": "06800198d0642e59",
+      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+      "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 02 Dec 2026 22:37:42 +0000"
+    },
+    {
+      "id": "adc8870ddbb4e427",
+      "title": "Enchanted Tools enters liquidation, seeks buyer",
+      "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 02 Dec 2026 17:34:07 +0000"
+    },
+    {
+      "id": "d642fe78866e20e2",
+      "title": "RealSense left one big company. Why is it joining another?",
+      "summary": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 02 Dec 2026 13:00:33 +0000"
+    },
+    {
       "id": "659784b9c77a7a8b",
       "title": "Top 10 robotics stories of November 2026",
       "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
@@ -514,33 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Tue, 24 Nov 2026 14:48:57 +0000"
-    },
-    {
-      "id": "3833c8ff06f9bf9f",
-      "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-      "summary": "John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season. The post How does Orchard AI fit into John Deere&#8217;s technology portfolio? appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 23 Nov 2026 20:29:55 +0000"
-    },
-    {
-      "id": "391998b2b040a15f",
-      "title": "Special Report: Engineering Focus on Motion Control",
-      "summary": "The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI. The post Special Report: Engineering Focus on Motion Control appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 23 Nov 2026 15:16:26 +0000"
-    },
-    {
-      "id": "6679fa4d5ff5d555",
-      "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-      "summary": "The NVIDIA board reversed its decision following discussions with Huang and senior U.S. government officials, amid growing pressure from the White House, investors and technology executives. The post NVIDIA reinstates Jensen Huang after 11-day absence appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 23 Nov 2026 14:20:46 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

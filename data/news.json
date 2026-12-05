@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:45:46.214938+00:00",
+  "updated": "2026-12-05T07:38:59.401011+00:00",
   "total": 78,
   "news": [
     {
@@ -10,6 +10,15 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "945434b71ed25cba",
@@ -156,10 +165,10 @@
       "published": "Tue, 24 Nov 2026 11:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be6744308",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -174,10 +183,10 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -217,15 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Sun, 22 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "7ad44f990f0c53ef",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Fri, 20 Nov 2026 10:00:00 GMT"
     },
     {
       "id": "75e5dd0c4a7c72c1",
@@ -408,6 +408,15 @@
       "published": "Thu, 05 Nov 2026 17:00:00 +0000"
     },
     {
+      "id": "fa474e23ee8d65f3",
+      "title": "Put the right intelligence in the right place",
+      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 04 Dec 2026 23:33:53 +0000"
+    },
+    {
       "id": "b3143544fe325113",
       "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
       "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
@@ -532,15 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Fri, 27 Nov 2026 13:56:43 +0000"
-    },
-    {
-      "id": "a5009cb242e7461a",
-      "title": "How Vention is cutting factory programming from weeks to minutes",
-      "summary": "Etienne Lacroix explains why AI deployment—not just better models—will define the future of industrial automation. The post How Vention is cutting factory programming from weeks to minutes appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-vention-is-cutting-factory-programming-from-weeks-to-minutes/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 25 Nov 2026 18:24:42 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

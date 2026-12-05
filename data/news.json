@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T07:38:59.401011+00:00",
+  "updated": "2026-12-05T20:26:00.501907+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+    },
     {
       "id": "7dd96501f27b5a89",
       "title": "Expanding AI access for California’s public servants",
@@ -77,7 +86,7 @@
     {
       "id": "5bd1befd09e03063",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "OpenAI",
       "category": "AI",
@@ -165,10 +174,10 @@
       "published": "Tue, 24 Nov 2026 11:00:00 GMT"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -183,10 +192,10 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be6744308",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -217,15 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "id": "1a10f1676d46fc01",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Sun, 22 Nov 2026 00:00:00 GMT"
     },
     {
       "id": "75e5dd0c4a7c72c1",
@@ -408,6 +408,15 @@
       "published": "Thu, 05 Nov 2026 17:00:00 +0000"
     },
     {
+      "id": "9b55968416076921",
+      "title": "How to choose the right perception for mobile robots",
+      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Sat, 05 Dec 2026 16:01:05 +0000"
+    },
+    {
       "id": "fa474e23ee8d65f3",
       "title": "Put the right intelligence in the right place",
       "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
@@ -532,15 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Mon, 30 Nov 2026 17:35:20 +0000"
-    },
-    {
-      "id": "fcdd3f112f74f9c6",
-      "title": "GXO doubling down on robotics in 2027",
-      "summary": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio. The post GXO doubling down on robotics in 2027 appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 27 Nov 2026 13:56:43 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-08T01:56:05.984321+00:00",
+  "updated": "2026-12-08T18:15:30.857113+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    },
     {
       "id": "4f74d0be62886077",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -183,19 +192,19 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be6744308",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -219,13 +228,22 @@
       "published": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "1259b534687dd8b3",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "source": "OpenAI",
+      "id": "8930167b62139fb9",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "c876d96cc3a8eb73",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
       "id": "e247d10d144848f4",
@@ -388,24 +406,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 10 Nov 2026 19:00:00 +0000"
-    },
-    {
-      "id": "59a8a5dd3afc5312",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 10 Nov 2026 14:00:00 +0000"
-    },
-    {
-      "id": "ef83b8dc18b1604d",
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 10 Nov 2026 13:00:00 +0000"
     },
     {
       "id": "ec0abfccb7efac47",

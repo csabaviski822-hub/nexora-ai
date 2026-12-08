@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:00:02.869996+00:00",
+  "updated": "2026-12-08T01:56:05.984321+00:00",
   "total": 78,
   "news": [
     {
@@ -174,19 +174,19 @@
       "published": "Tue, 24 Nov 2026 11:00:00 GMT"
     },
     {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "a3c9028eefd69cfd",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "a3c9028eefd69cfd",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "id": "89a905d5eae9fa3e",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
@@ -226,6 +226,15 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "id": "e247d10d144848f4",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Abstract intersecting boxes",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Mon, 07 Dec 2026 18:00:00 +0000"
     },
     {
       "id": "75e5dd0c4a7c72c1",
@@ -399,13 +408,22 @@
       "published": "Tue, 10 Nov 2026 13:00:00 +0000"
     },
     {
-      "id": "27b87d65d3f99406",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 05 Nov 2026 17:00:00 +0000"
+      "id": "ec0abfccb7efac47",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 07 Dec 2026 22:08:42 +0000"
+    },
+    {
+      "id": "7554f762b7655162",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 07 Dec 2026 18:53:47 +0000"
     },
     {
       "id": "9b55968416076921",
@@ -523,24 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Mon, 30 Nov 2026 21:04:29 +0000"
-    },
-    {
-      "id": "bc684698ad228de0",
-      "title": "Why humanoids need more than position feedback",
-      "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control. The post Why humanoids need more than position feedback appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 30 Nov 2026 18:22:07 +0000"
-    },
-    {
-      "id": "5a49afcb0911e4fc",
-      "title": "Can robots help America build nuclear reactors faster?",
-      "summary": "The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap. The post Can robots help America build nuclear reactors faster? appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 30 Nov 2026 17:35:20 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

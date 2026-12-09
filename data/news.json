@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-08T18:15:30.857113+00:00",
+  "updated": "2026-12-09T03:45:35.029303+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
     {
       "id": "9d9823e93f22dcd6",
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -210,24 +228,6 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "b0689cf87ab570a4",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 23 Nov 2026 21:20:00 GMT"
-    },
-    {
-      "id": "10878202550bbbf9",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "8930167b62139fb9",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
@@ -408,6 +408,24 @@
       "published": "Tue, 10 Nov 2026 19:00:00 +0000"
     },
     {
+      "id": "b1e2d28b82c28d11",
+      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 09 Dec 2026 00:01:30 +0000"
+    },
+    {
+      "id": "b04af9ecb9503ff9",
+      "title": "Burro’s mobile robots finding new fields of work",
+      "summary": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 08 Dec 2026 18:44:41 +0000"
+    },
+    {
       "id": "ec0abfccb7efac47",
       "title": "AMD acquires robotics simulation developer Robotec.ai",
       "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
@@ -523,24 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Tue, 01 Dec 2026 05:34:29 +0000"
-    },
-    {
-      "id": "4d5cfeddeebeeb6b",
-      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-      "summary": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits. The post MassRobotics, AWS, NVIDIA seeking physical AI startups appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 30 Nov 2026 21:27:48 +0000"
-    },
-    {
-      "id": "65b15cfcfef6a6ea",
-      "title": "China imposes export controls on robotics",
-      "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations. The post China imposes export controls on robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 30 Nov 2026 21:04:29 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

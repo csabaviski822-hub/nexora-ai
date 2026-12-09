@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-09T03:45:35.029303+00:00",
+  "updated": "2026-12-09T20:49:40.221380+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT"
+    },
     {
       "id": "ed1489c8631c87b3",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -210,22 +228,13 @@
       "published": "Tue, 24 Nov 2026 00:00:00 GMT"
     },
     {
-      "id": "7e14b56be6744308",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
+      "id": "68198ff7b36f8691",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT"
-    },
-    {
-      "id": "89a905d5eae9fa3e",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT"
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000"
     },
     {
       "id": "8930167b62139fb9",
@@ -399,13 +408,22 @@
       "published": "Wed, 11 Nov 2026 09:00:00 +0000"
     },
     {
-      "id": "c0101f36ad82bf91",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 10 Nov 2026 19:00:00 +0000"
+      "id": "416f648acc7cfc80",
+      "title": "Inside Neuralink’s brain-controlled robot arm",
+      "summary": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 09 Dec 2026 19:41:35 +0000"
+    },
+    {
+      "id": "80e9883a5bbe56b6",
+      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
+      "summary": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&#038;J’s Monarch robot for kidney stones appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 09 Dec 2026 15:40:38 +0000"
     },
     {
       "id": "b1e2d28b82c28d11",
@@ -523,24 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Tue, 01 Dec 2026 19:59:21 +0000"
-    },
-    {
-      "id": "bd0820ec5974ea27",
-      "title": "Proception takes hands-first approach with Pro-1 robot",
-      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation. The post Proception takes hands-first approach with Pro-1 robot appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 01 Dec 2026 17:08:29 +0000"
-    },
-    {
-      "id": "9a5e0cb4fec59a2e",
-      "title": "How Generative Bionics built a humanoid robot in six months",
-      "summary": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed. The post How Generative Bionics built a humanoid robot in six months appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 01 Dec 2026 05:34:29 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

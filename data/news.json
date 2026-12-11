@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-10T14:25:23.181056+00:00",
+  "updated": "2026-12-11T09:13:00.260425+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "41662e5aecd5b067",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Thu, 10 Dec 2026 15:00:00 GMT"
+    },
     {
       "id": "cf030aa2cfc26279",
       "title": "Honoring human rights defenders",
@@ -10,6 +19,24 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 10 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "id": "262bf506e3e1dae9",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "id": "4009cd96dd729370",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
       "id": "9aaa3714ce73d712",
@@ -201,31 +228,40 @@
       "published": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
-      "id": "ed36a6f663ddfbb0",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
+      "id": "7ece8811cec0e5df",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "a435f3dde9cf1dba",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
+      "id": "b2c90614b5e44038",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "ac2f786b30f6d457",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
+      "id": "da98d010a0f8efcc",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT"
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "id": "2ffb2d4390ec3e1f",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "A barn in a grass field",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Thu, 10 Dec 2026 16:00:00 +0000"
     },
     {
       "id": "24af17d4f6e9c01a",
@@ -372,40 +408,31 @@
       "published": "Tue, 17 Nov 2026 17:00:00 +0000"
     },
     {
-      "id": "dfc32ad6652396f0",
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "summary": "tbd",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Mon, 16 Nov 2026 14:00:00 +0000"
+      "id": "844726463b9f7d2e",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 23:49:12 +0000"
     },
     {
-      "id": "f19cddd04797ae7d",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 12 Nov 2026 18:00:00 +0000"
+      "id": "b9bf3415616f743b",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 21:46:09 +0000"
     },
     {
-      "id": "c06fca3b9549fb95",
-      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Wed, 11 Nov 2026 18:00:00 +0000"
-    },
-    {
-      "id": "eac4d84ef949975e",
-      "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-      "summary": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Wed, 11 Nov 2026 16:00:00 +0000"
+      "id": "db0c928242b55939",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 16:27:27 +0000"
     },
     {
       "id": "b87c39e7d3a3089f",
@@ -514,33 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Thu, 03 Dec 2026 20:12:30 +0000"
-    },
-    {
-      "id": "06800198d0642e59",
-      "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-      "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots. The post SafeWorld collaborates with NVIDIA to further safety testing for robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 02 Dec 2026 22:37:42 +0000"
-    },
-    {
-      "id": "adc8870ddbb4e427",
-      "title": "Enchanted Tools enters liquidation, seeks buyer",
-      "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 02 Dec 2026 17:34:07 +0000"
-    },
-    {
-      "id": "d642fe78866e20e2",
-      "title": "RealSense left one big company. Why is it joining another?",
-      "summary": "Less than 17 months after spinning out of Intel, RealSense is joining Cognex in a $500 million deal. RealSense had been preparing for a possible IPO in 2028. The post RealSense left one big company. Why is it joining another? appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 02 Dec 2026 13:00:33 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

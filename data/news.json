@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-11T09:13:00.260425+00:00",
+  "updated": "2026-12-12T05:50:08.120790+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "id": "e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    },
     {
       "id": "41662e5aecd5b067",
       "title": "Investing in San Francisco",
@@ -210,24 +228,6 @@
       "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "0578a492dd719d53",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Tue, 01 Dec 2026 16:30:00 GMT"
-    },
-    {
-      "id": "c342853d324ffd16",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
-    },
-    {
       "id": "7ece8811cec0e5df",
       "title": "New updates to SynthID Detector",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
@@ -408,6 +408,24 @@
       "published": "Tue, 17 Nov 2026 17:00:00 +0000"
     },
     {
+      "id": "28cf8c927cf2fb6c",
+      "title": "The hidden data problem holding back physical AI",
+      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 11 Dec 2026 22:37:08 +0000"
+    },
+    {
+      "id": "5e1885feeb9bdfc9",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 11 Dec 2026 18:52:13 +0000"
+    },
+    {
       "id": "844726463b9f7d2e",
       "title": "How Hai Robotics doubled its contracted robots in three months",
       "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
@@ -523,24 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Fri, 04 Dec 2026 19:25:21 +0000"
-    },
-    {
-      "id": "cd32442fba29e3c4",
-      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
-      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms. The post U.S. Air Force to test Agility&#8217;s Digit humanoid in aircraft inspections appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 03 Dec 2026 22:58:50 +0000"
-    },
-    {
-      "id": "84bab5413639fcae",
-      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-      "summary": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications. The post e-con Systems launches the Darsi Ultra edge AI compute platform appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 03 Dec 2026 20:12:30 +0000"
     },
     {
       "id": "38c35aacca94d0ae",

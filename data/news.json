@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-14T07:49:20.640661+00:00",
-  "total": 78,
+  "updated": "2026-12-15T10:02:06.479398+00:00",
+  "total": 63,
   "news": [
+    {
+      "id": "974ad9b2839a5e5f",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "id": "db0dc8bb8f489155",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "062ab09e0119b326",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "id": "07658956d3a44794",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "be7dd943d5814661",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "5410625b4f9dcddc",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "cf43bdf1328935a6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
     {
       "id": "c530ccf1893932c2",
       "title": "Introducing GPT‑6.3 Astra",
@@ -163,69 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "b29cd02dde08de01",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "id": "cb268dfcb2ffdabc",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "id": "1e64b36b869d8d72",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 01:05:00 GMT"
-    },
-    {
-      "id": "5bd1befd09e03063",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "29451cfad35c65c6",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "id": "02aec8b53abe4b23",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "id": "b0b0d8a03e09294c",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 02 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "7ece8811cec0e5df",
@@ -408,139 +408,22 @@
       "published": "Tue, 17 Nov 2026 17:00:00 +0000"
     },
     {
-      "id": "28cf8c927cf2fb6c",
-      "title": "The hidden data problem holding back physical AI",
-      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 11 Dec 2026 22:37:08 +0000"
+      "id": "5beef147a7815df4",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA Robotics",
+      "category": "HUMANOIDS",
+      "published": "Thu, 10 Dec 2026 17:00:35 +0000"
     },
     {
-      "id": "5e1885feeb9bdfc9",
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 11 Dec 2026 18:52:13 +0000"
-    },
-    {
-      "id": "844726463b9f7d2e",
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 23:49:12 +0000"
-    },
-    {
-      "id": "b9bf3415616f743b",
-      "title": "Black Forest Labs acquires mimic robotics",
-      "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 21:46:09 +0000"
-    },
-    {
-      "id": "db0c928242b55939",
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 16:27:27 +0000"
-    },
-    {
-      "id": "b87c39e7d3a3089f",
-      "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-      "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 09 Dec 2026 23:29:14 +0000"
-    },
-    {
-      "id": "416f648acc7cfc80",
-      "title": "Inside Neuralink’s brain-controlled robot arm",
-      "summary": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 09 Dec 2026 19:41:35 +0000"
-    },
-    {
-      "id": "80e9883a5bbe56b6",
-      "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-      "summary": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&#038;J’s Monarch robot for kidney stones appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 09 Dec 2026 15:40:38 +0000"
-    },
-    {
-      "id": "b1e2d28b82c28d11",
-      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots. The post Why biomechanical accuracy matters more than photorealism in humanoid training appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 09 Dec 2026 00:01:30 +0000"
-    },
-    {
-      "id": "b04af9ecb9503ff9",
-      "title": "Burro’s mobile robots finding new fields of work",
-      "summary": "Burro is putting its robots to work in rail yards and car lots while continuing to serve growers. It’s investing in simulation to help test its robots across a wider range of environments. The post Burro’s mobile robots finding new fields of work appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 08 Dec 2026 18:44:41 +0000"
-    },
-    {
-      "id": "ec0abfccb7efac47",
-      "title": "AMD acquires robotics simulation developer Robotec.ai",
-      "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 07 Dec 2026 22:08:42 +0000"
-    },
-    {
-      "id": "7554f762b7655162",
-      "title": "Inside Motional’s road to driverless robotaxis with Uber",
-      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 07 Dec 2026 18:53:47 +0000"
-    },
-    {
-      "id": "9b55968416076921",
-      "title": "How to choose the right perception for mobile robots",
-      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Sat, 05 Dec 2026 16:01:05 +0000"
-    },
-    {
-      "id": "fa474e23ee8d65f3",
-      "title": "Put the right intelligence in the right place",
-      "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 04 Dec 2026 23:33:53 +0000"
-    },
-    {
-      "id": "b3143544fe325113",
-      "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-      "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 04 Dec 2026 19:25:21 +0000"
+      "id": "1db277e961ee58c4",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source": "NVIDIA Robotics",
+      "category": "HUMANOIDS",
+      "published": "Mon, 07 Dec 2026 22:09:17 +0000"
     },
     {
       "id": "38c35aacca94d0ae",
@@ -577,15 +460,6 @@
       "source": "NVIDIA Robotics",
       "category": "HUMANOIDS",
       "published": "Mon, 23 Nov 2026 17:00:08 +0000"
-    },
-    {
-      "id": "5beef147a7815df4",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "source": "NVIDIA Robotics",
-      "category": "HUMANOIDS",
-      "published": "Thu, 19 Nov 2026 17:00:35 +0000"
     },
     {
       "id": "0a9ebdb63db3687d",
@@ -694,15 +568,6 @@
       "source": "NVIDIA Robotics",
       "category": "HUMANOIDS",
       "published": "Tue, 07 Jul 2026 06:00:26 +0000"
-    },
-    {
-      "id": "f45efe482dc8c305",
-      "title": "How Jaiveer Singh Is Helping Robots — and Developers — Move Faster",
-      "summary": "When Jaiveer Singh talks about robots, he doesn’t begin with spectacle. He begins with infrastructure: the boards inside machines, the software that lets developers see through a robot&#8217;s cameras and the engineering required before a robot can leave a demo floor to do something useful. As a robotics software engineer who leads the team behind [&#8230;]",
-      "url": "https://blogs.nvidia.com/blog/nvidia-life-jaiveer-singh/",
-      "source": "NVIDIA Robotics",
-      "category": "HUMANOIDS",
-      "published": "Tue, 30 Jun 2026 15:00:49 +0000"
     }
   ]
 }

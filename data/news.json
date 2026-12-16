@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-15T10:02:06.479398+00:00",
+  "updated": "2026-12-16T05:54:48.560825+00:00",
   "total": 63,
   "news": [
+    {
+      "id": "4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "id": "297804c941d40c1c",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 15 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "id": "4e8d7ac29fe69b03",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+    },
     {
       "id": "974ad9b2839a5e5f",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -39,10 +75,10 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "be7dd943d5814661",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "id": "cf43bdf1328935a6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
@@ -57,10 +93,10 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "cf43bdf1328935a6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "be7dd943d5814661",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
@@ -192,40 +228,40 @@
       "published": "Fri, 04 Dec 2026 16:00:00 GMT"
     },
     {
-      "id": "d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
+      "id": "472a13cd5b8ace52",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "a video showing the flow launch film",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT"
+      "published": "Tue, 15 Dec 2026 18:00:00 +0000"
     },
     {
-      "id": "945434b71ed25cba",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
+      "id": "d479c9a88cf52121",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+      "published": "Tue, 15 Dec 2026 17:30:00 +0000"
     },
     {
-      "id": "4cb875fa8c036c79",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
+      "id": "3681d10be0013ba1",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+      "published": "Tue, 15 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
+      "id": "c5aed2515ead2fc7",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
     },
     {
       "id": "7ece8811cec0e5df",
@@ -282,19 +318,19 @@
       "published": "Wed, 09 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "8930167b62139fb9",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "id": "c876d96cc3a8eb73",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "c876d96cc3a8eb73",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "id": "8930167b62139fb9",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
@@ -370,42 +406,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "Mon, 23 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "1b3aafed7dd5d45c",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Gemini spark on a space background",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 18:00:00 +0000"
-    },
-    {
-      "id": "d47c74f9a7ce43a8",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 19 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "00a064e6720eae62",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Wed, 18 Nov 2026 17:00:00 +0000"
-    },
-    {
-      "id": "b451aff394adbb42",
-      "title": "Put Gemini to work for you",
-      "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 17 Nov 2026 17:00:00 +0000"
     },
     {
       "id": "5beef147a7815df4",

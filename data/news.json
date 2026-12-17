@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-17T05:46:41.400946+00:00",
+  "updated": "2026-12-17T12:56:43.387491+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "a9e79e8ade0e8634",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+    },
     {
       "id": "b9e09e746230010f",
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -21,19 +30,19 @@
       "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "id": "e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
@@ -93,10 +102,10 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "cf43bdf1328935a6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "5410625b4f9dcddc",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
@@ -111,10 +120,10 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "5410625b4f9dcddc",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "cf43bdf1328935a6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
@@ -217,15 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "9d9823e93f22dcd6",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Tue, 08 Dec 2026 05:00:00 GMT"
     },
     {
       "id": "ebba7d7b1d91adf3",

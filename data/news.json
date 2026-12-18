@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-18T12:37:55.743428+00:00",
-  "total": 63,
+  "updated": "2026-12-18T21:55:23.068695+00:00",
+  "total": 78,
   "news": [
+    {
+      "id": "88f5bfc0a828ea1a",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT"
+    },
+    {
+      "id": "88243b2551bd3a7b",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "id": "d83a856607b58afd",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
     {
       "id": "87588e29dd0215bb",
       "title": "Global post-election report",
@@ -39,19 +75,19 @@
       "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "id": "e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
@@ -192,40 +228,13 @@
       "published": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "9aaa3714ce73d712",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
+      "id": "5deaeedc4f145dbf",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
       "category": "AI",
-      "published": "Wed, 09 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "id": "8e6b1c07d0ac437b",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "id": "d07834eb3d561c92",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Wed, 09 Dec 2026 09:00:00 GMT"
-    },
-    {
-      "id": "ed1489c8631c87b3",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
     },
     {
       "id": "c55ac896ce09b958",
@@ -399,13 +408,139 @@
       "published": "Thu, 03 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "3a538bff38163b68",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+      "id": "f7feb231cc6fea75",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 18 Dec 2026 20:44:04 +0000"
+    },
+    {
+      "id": "2ba08821f26fda41",
+      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+      "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 19:18:33 +0000"
+    },
+    {
+      "id": "0641e5a761eeba35",
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel&#8217;s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 16:27:38 +0000"
+    },
+    {
+      "id": "692170ab8ed21f94",
+      "title": "How to win your first customers in robotics",
+      "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 15:55:53 +0000"
+    },
+    {
+      "id": "d66e7a03aaa724de",
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 16 Dec 2026 23:35:43 +0000"
+    },
+    {
+      "id": "f9b732797382c61c",
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 16 Dec 2026 20:37:46 +0000"
+    },
+    {
+      "id": "259d6d282ce5806a",
+      "title": "Human delivery drivers are showing Spot the way",
+      "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 21:08:36 +0000"
+    },
+    {
+      "id": "729006c79dc3088c",
+      "title": "ABB wants AI developers to put its robots to work",
+      "summary": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models. The post ABB wants AI developers to put its robots to work appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 17:51:13 +0000"
+    },
+    {
+      "id": "1b12b8c281175233",
+      "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+      "summary": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool. The post From trailer to pallet, Pixmo robots pull double duty at Saddle Creek appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "id": "8032d7d5ab7a2e13",
+      "title": "Meet the robots helping FedEx deliver packages through the holidays",
+      "summary": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. The post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 14 Dec 2026 21:06:41 +0000"
+    },
+    {
+      "id": "28cf8c927cf2fb6c",
+      "title": "The hidden data problem holding back physical AI",
+      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 11 Dec 2026 22:37:08 +0000"
+    },
+    {
+      "id": "5e1885feeb9bdfc9",
+      "title": "Why cataract surgery is an eye-opening challenge for robots",
+      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 11 Dec 2026 18:52:13 +0000"
+    },
+    {
+      "id": "844726463b9f7d2e",
+      "title": "How Hai Robotics doubled its contracted robots in three months",
+      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 23:49:12 +0000"
+    },
+    {
+      "id": "b9bf3415616f743b",
+      "title": "Black Forest Labs acquires mimic robotics",
+      "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 21:46:09 +0000"
+    },
+    {
+      "id": "db0c928242b55939",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 10 Dec 2026 16:27:27 +0000"
     },
     {
       "id": "5beef147a7815df4",

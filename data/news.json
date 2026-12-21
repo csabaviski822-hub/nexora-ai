@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-21T05:31:30.192110+00:00",
+  "updated": "2026-12-21T15:05:12.000292+00:00",
   "total": 78,
   "news": [
+    {
+      "id": "9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
     {
       "id": "88f5bfc0a828ea1a",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -30,6 +57,15 @@
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
+      "id": "d83a856607b58afd",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
       "id": "5bd559d3620895a8",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -43,15 +79,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "id": "d83a856607b58afd",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -183,15 +210,6 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "cf43bdf1328935a6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-    },
-    {
       "id": "5410625b4f9dcddc",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
@@ -201,31 +219,13 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "c530ccf1893932c2",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "id": "cf43bdf1328935a6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "category": "AI",
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "id": "e81222d1930030d5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "id": "41662e5aecd5b067",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Thu, 10 Dec 2026 15:00:00 GMT"
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "5deaeedc4f145dbf",

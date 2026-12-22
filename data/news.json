@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T15:05:12.000292+00:00",
-  "total": 78,
+  "updated": "2026-12-22T00:29:38.431329+00:00",
+  "total": 63,
   "news": [
     {
       "id": "9935b53850acd722",
@@ -28,6 +28,15 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
+    {
+      "id": "7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "88f5bfc0a828ea1a",
@@ -66,15 +75,6 @@
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-    },
-    {
       "id": "cafa28babd98a68f",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
@@ -88,6 +88,15 @@
       "title": "From better models to faster inference with Etched",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -201,15 +210,6 @@
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "be7dd943d5814661",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-    },
-    {
       "id": "5410625b4f9dcddc",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
@@ -219,13 +219,22 @@
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "cf43bdf1328935a6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "be7dd943d5814661",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "71e961dcc15b7cd5",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 16:00:00 +0000"
     },
     {
       "id": "5deaeedc4f145dbf",
@@ -363,19 +372,19 @@
       "published": "Wed, 09 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "8930167b62139fb9",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "id": "c876d96cc3a8eb73",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
-      "id": "c876d96cc3a8eb73",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "id": "8930167b62139fb9",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
@@ -397,150 +406,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "Thu, 03 Dec 2026 18:00:00 +0000"
-    },
-    {
-      "id": "d6b6a32a1b442e60",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "f7feb231cc6fea75",
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 18 Dec 2026 20:44:04 +0000"
-    },
-    {
-      "id": "2ba08821f26fda41",
-      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-      "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 17 Dec 2026 19:18:33 +0000"
-    },
-    {
-      "id": "0641e5a761eeba35",
-      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
-      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel&#8217;s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 17 Dec 2026 16:27:38 +0000"
-    },
-    {
-      "id": "692170ab8ed21f94",
-      "title": "How to win your first customers in robotics",
-      "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 17 Dec 2026 15:55:53 +0000"
-    },
-    {
-      "id": "d66e7a03aaa724de",
-      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
-      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 16 Dec 2026 23:35:43 +0000"
-    },
-    {
-      "id": "f9b732797382c61c",
-      "title": "The best of times, the worst of times: robotics investing in 2026",
-      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Wed, 16 Dec 2026 20:37:46 +0000"
-    },
-    {
-      "id": "259d6d282ce5806a",
-      "title": "Human delivery drivers are showing Spot the way",
-      "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 15 Dec 2026 21:08:36 +0000"
-    },
-    {
-      "id": "729006c79dc3088c",
-      "title": "ABB wants AI developers to put its robots to work",
-      "summary": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models. The post ABB wants AI developers to put its robots to work appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 15 Dec 2026 17:51:13 +0000"
-    },
-    {
-      "id": "1b12b8c281175233",
-      "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
-      "summary": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool. The post From trailer to pallet, Pixmo robots pull double duty at Saddle Creek appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "id": "8032d7d5ab7a2e13",
-      "title": "Meet the robots helping FedEx deliver packages through the holidays",
-      "summary": "Right now, FedEx is using the latest robotics and AI technologies to keep up with the holiday season rush. The post Meet the robots helping FedEx deliver packages through the holidays appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Mon, 14 Dec 2026 21:06:41 +0000"
-    },
-    {
-      "id": "28cf8c927cf2fb6c",
-      "title": "The hidden data problem holding back physical AI",
-      "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 11 Dec 2026 22:37:08 +0000"
-    },
-    {
-      "id": "5e1885feeb9bdfc9",
-      "title": "Why cataract surgery is an eye-opening challenge for robots",
-      "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Fri, 11 Dec 2026 18:52:13 +0000"
-    },
-    {
-      "id": "844726463b9f7d2e",
-      "title": "How Hai Robotics doubled its contracted robots in three months",
-      "summary": "HaiPick Climb is a simplified ASRS that uses tall, mobile robots which navigate narrow aisles to pick bins up to 12 meters high (39.4 ft). The post How Hai Robotics doubled its contracted robots in three months appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 23:49:12 +0000"
-    },
-    {
-      "id": "b9bf3415616f743b",
-      "title": "Black Forest Labs acquires mimic robotics",
-      "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 21:46:09 +0000"
-    },
-    {
-      "id": "db0c928242b55939",
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Thu, 10 Dec 2026 16:27:27 +0000"
     },
     {
       "id": "5beef147a7815df4",

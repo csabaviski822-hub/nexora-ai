@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:29:38.431329+00:00",
+  "updated": "2026-12-22T13:55:18.763748+00:00",
   "total": 63,
   "news": [
     {
@@ -28,6 +28,15 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "7bcfd617ed679f32",
@@ -66,10 +75,10 @@
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "d83a856607b58afd",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -84,19 +93,19 @@
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "30bc467cf00aa228",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "5bd559d3620895a8",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "id": "d83a856607b58afd",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -138,19 +147,19 @@
       "published": "Wed, 16 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "e86aae62215a24bc",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "id": "4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "url": "https://openai.com/index/the-judgement-bubble",
+      "id": "e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 18:00:00 GMT"
@@ -208,15 +217,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 14 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "id": "5410625b4f9dcddc",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT"
     },
     {
       "id": "be7dd943d5814661",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:52:49.510344+00:00",
+  "updated": "2026-12-24T05:58:30.579600+00:00",
   "total": 63,
   "news": [
     {
@@ -7,6 +7,15 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "AI",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI",
       "category": "AI",
       "published": "Wed, 23 Dec 2026 00:00:00 GMT"
@@ -66,19 +75,19 @@
       "published": "Mon, 21 Dec 2026 05:44:00 GMT"
     },
     {
-      "id": "7bcfd617ed679f32",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "8d12fe1fc95325c9",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "8d12fe1fc95325c9",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
       "category": "AI",
       "published": "Mon, 21 Dec 2026 00:00:00 GMT"
@@ -111,10 +120,10 @@
       "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
-      "id": "30bc467cf00aa228",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "cafa28babd98a68f",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -138,10 +147,10 @@
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
     },
     {
-      "id": "cafa28babd98a68f",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "category": "AI",
       "published": "Fri, 18 Dec 2026 00:00:00 GMT"
@@ -217,15 +226,6 @@
       "source": "OpenAI",
       "category": "AI",
       "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "id": "974ad9b2839a5e5f",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source": "OpenAI",
-      "category": "AI",
-      "published": "Mon, 14 Dec 2026 20:00:00 GMT"
     },
     {
       "id": "71e961dcc15b7cd5",

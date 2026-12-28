@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T06:17:14.365391+00:00",
-  "total": 63,
+  "updated": "2026-12-28T22:23:17.028516+00:00",
+  "total": 78,
   "news": [
     {
       "id": "7c825765ca7384c2",
@@ -228,6 +228,15 @@
       "published": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
+      "id": "bb655b0433d72ed2",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+    },
+    {
       "id": "71e961dcc15b7cd5",
       "title": "70 of our most helpful tips and prompts of 2026",
       "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
@@ -399,13 +408,139 @@
       "published": "Mon, 07 Dec 2026 18:00:00 +0000"
     },
     {
-      "id": "75e5dd0c4a7c72c1",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Thu, 03 Dec 2026 18:00:00 +0000"
+      "id": "b2854b4ac03b2e6c",
+      "title": "10 most popular robotics stories of 2026",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 28 Dec 2026 20:03:10 +0000"
+    },
+    {
+      "id": "ba0114c253413340",
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+      "summary": "The Robotics Summit &#038; Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more. The post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 28 Dec 2026 17:04:21 +0000"
+    },
+    {
+      "id": "df60ec761703890d",
+      "title": "Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot",
+      "summary": "Ion uses fiber-optic shape-sensing technology to navigate the lung’s intricate airways, helping physicians biopsy and pinpoint tiny tumors. The post Finding tiny lung tumors is just the beginning for Intuitive’s Ion robot appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 23 Dec 2026 20:26:49 +0000"
+    },
+    {
+      "id": "2574d44872594f99",
+      "title": "Why scaling robotics in 2027 requires more than AI",
+      "summary": "Locus Robotics discusses why fleet reliability, operational efficiency, safety, and ROI will be critical to scaling robot deployments in 2027. The post Why scaling robotics in 2027 requires more than AI appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 22 Dec 2026 19:00:23 +0000"
+    },
+    {
+      "id": "55e586a5b974452e",
+      "title": "Five Pillars of Successful Robotics Adoption",
+      "summary": "Demonstrating the ability of a robot to perform a specific task is one thing, but engineering it to perform multiple tasks reliably throughout a manufacturing shift is a very different and complex challenge. Ricky Watts, general manager and senior director of Intel’s Industrial and Robotics Division, described one robotics manufacturer whose automotive customer wanted a [&#8230;] The post Five Pillars of Successful Robotics Adoption appeared firs",
+      "url": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 22 Dec 2026 18:21:20 +0000"
+    },
+    {
+      "id": "dc7b5dd9abe08d2b",
+      "title": "The 2026 robotics year in review",
+      "summary": "Unpacking the 2026 robotics stories that sparked curiosity and debate across the industry and our newsroom. The post The 2026 robotics year in review appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Mon, 21 Dec 2026 17:32:40 +0000"
+    },
+    {
+      "id": "f7feb231cc6fea75",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Fri, 18 Dec 2026 20:44:04 +0000"
+    },
+    {
+      "id": "2ba08821f26fda41",
+      "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+      "summary": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 19:18:33 +0000"
+    },
+    {
+      "id": "0641e5a761eeba35",
+      "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+      "summary": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel&#8217;s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 16:27:38 +0000"
+    },
+    {
+      "id": "692170ab8ed21f94",
+      "title": "How to win your first customers in robotics",
+      "summary": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Thu, 17 Dec 2026 15:55:53 +0000"
+    },
+    {
+      "id": "d66e7a03aaa724de",
+      "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+      "summary": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 16 Dec 2026 23:35:43 +0000"
+    },
+    {
+      "id": "f9b732797382c61c",
+      "title": "The best of times, the worst of times: robotics investing in 2026",
+      "summary": "Robotics investment hits a record $60B in 2026 via mega-rounds, yet scarce exits and weak public markets challenge investors. The post The best of times, the worst of times: robotics investing in 2026 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 16 Dec 2026 20:37:46 +0000"
+    },
+    {
+      "id": "259d6d282ce5806a",
+      "title": "Human delivery drivers are showing Spot the way",
+      "summary": "Nearly a decade after its first delivery experiments, Boston Dynamics is working with Veho to tackle the technical and economic challenges of last-mile delivery. The post Human delivery drivers are showing Spot the way appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 21:08:36 +0000"
+    },
+    {
+      "id": "729006c79dc3088c",
+      "title": "ABB wants AI developers to put its robots to work",
+      "summary": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models. The post ABB wants AI developers to put its robots to work appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 17:51:13 +0000"
+    },
+    {
+      "id": "1b12b8c281175233",
+      "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+      "summary": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool. The post From trailer to pallet, Pixmo robots pull double duty at Saddle Creek appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
     },
     {
       "id": "5beef147a7815df4",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:59:36.444965+00:00",
+  "updated": "2026-12-29T19:54:39.756081+00:00",
   "total": 78,
   "news": [
     {
@@ -228,6 +228,24 @@
       "published": "Tue, 15 Dec 2026 08:00:00 GMT"
     },
     {
+      "id": "2270658696fa7f50",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Tue, 29 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "id": "3a38614c1e110685",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "category": "AI",
+      "published": "Tue, 29 Dec 2026 15:00:00 +0000"
+    },
+    {
       "id": "bb655b0433d72ed2",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
@@ -388,24 +406,6 @@
       "source": "Google AI",
       "category": "AI",
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "8930167b62139fb9",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-    },
-    {
-      "id": "e247d10d144848f4",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Abstract intersecting boxes",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "category": "AI",
-      "published": "Mon, 07 Dec 2026 18:00:00 +0000"
     },
     {
       "id": "b2854b4ac03b2e6c",

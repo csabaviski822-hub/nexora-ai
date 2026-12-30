@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:54:39.756081+00:00",
+  "updated": "2026-12-30T06:13:04.008294+00:00",
   "total": 78,
   "news": [
     {
@@ -408,6 +408,15 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "eff67e4d7a97e480",
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Tue, 29 Dec 2026 22:19:22 +0000"
+    },
+    {
       "id": "b2854b4ac03b2e6c",
       "title": "10 most popular robotics stories of 2026",
       "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026. The post 10 most popular robotics stories of 2026 appeared first on The Robot Report .",
@@ -532,15 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Tue, 15 Dec 2026 17:51:13 +0000"
-    },
-    {
-      "id": "1b12b8c281175233",
-      "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
-      "summary": "At Saddle Creek’s facility, identical mobile manipulators are handling both trailer unloading and palletization—delivering a flexible robotic labor pool. The post From trailer to pallet, Pixmo robots pull double duty at Saddle Creek appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 15 Dec 2026 14:00:00 +0000"
     },
     {
       "id": "5beef147a7815df4",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:15:56.353138+00:00",
+  "updated": "2026-12-30T23:35:36.289793+00:00",
   "total": 78,
   "news": [
     {
@@ -408,6 +408,15 @@
       "published": "Tue, 08 Dec 2026 17:00:00 +0000"
     },
     {
+      "id": "c8139012ed7b84f4",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. The post Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI appeared first on The Robot Report .",
+      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "source": "The Robot Report",
+      "category": "ROBOTICS",
+      "published": "Wed, 30 Dec 2026 21:19:04 +0000"
+    },
+    {
       "id": "eff67e4d7a97e480",
       "title": "10 robotics funding deals worth more than $1B in 2026",
       "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
@@ -532,15 +541,6 @@
       "source": "The Robot Report",
       "category": "ROBOTICS",
       "published": "Tue, 15 Dec 2026 21:08:36 +0000"
-    },
-    {
-      "id": "729006c79dc3088c",
-      "title": "ABB wants AI developers to put its robots to work",
-      "summary": "OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion data to train AI models. The post ABB wants AI developers to put its robots to work appeared first on The Robot Report .",
-      "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-      "source": "The Robot Report",
-      "category": "ROBOTICS",
-      "published": "Tue, 15 Dec 2026 17:51:13 +0000"
     },
     {
       "id": "5beef147a7815df4",
